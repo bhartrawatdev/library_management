@@ -40,7 +40,3 @@ class User:
 
         print(
             f"Hi! {user_name}, You are registered in library with id: {user_id}")
-
-
-user1 = User("Bhart", "101")
-user1.new_user()

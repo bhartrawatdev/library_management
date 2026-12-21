@@ -38,7 +38,3 @@ class Library:
             json.dump({"books": books}, f, indent=2)
 
         print(f"{self.book} has been returned successfully.")
-
-
-user1 = Library("Atomic Habits")
-user1.return_book()
